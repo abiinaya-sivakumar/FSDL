@@ -1,0 +1,171 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #e9edf3;
+    font-family: 'Arial', sans-serif;
+    padding: 30px;
+    color: #333;
+}
+
+.resume {
+    max-width: 900px;
+    margin: auto;
+    background: white;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.12);
+}
+
+/* Header */
+
+header {
+    background: #102a43;
+    color: white;
+    padding: 35px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 34px;
+    letter-spacing: 3px;
+}
+
+header h3 {
+    margin: 10px 0 18px;
+    font-weight: normal;
+    color: #d9e6f2;
+}
+
+.contact {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    font-size: 13px;
+}
+
+/* Main Layout */
+
+.content {
+    display: grid;
+    grid-template-columns: 32% 68%;
+}
+
+/* Left Sidebar */
+
+aside {
+    background: #edf2f7;
+    padding: 25px;
+}
+
+main {
+    padding: 30px;
+}
+
+/* Sections */
+
+section {
+    margin-bottom: 25px;
+}
+
+h2 {
+    color: #102a43;
+    font-size: 16px;
+    letter-spacing: 1px;
+    border-bottom: 2px solid #102a43;
+    padding-bottom: 8px;
+    margin-bottom: 15px;
+}
+
+h3 {
+    color: #243b53;
+    font-size: 15px;
+    margin-bottom: 7px;
+}
+
+p, li {
+    font-size: 13px;
+    line-height: 1.7;
+    color: #486581;
+}
+
+ul {
+    padding-left: 18px;
+}
+
+.item {
+    margin-bottom: 18px;
+}
+
+.item b {
+    color: #102a43;
+    font-size: 13px;
+}
+
+/* Download Button */
+
+.download {
+    display: block;
+    margin: 25px auto;
+    padding: 13px 25px;
+    background: #102a43;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.download:hover {
+    background: #243b53;
+}
+
+/* Responsive Design */
+
+@media (max-width: 650px) {
+
+    body {
+        padding: 10px;
+    }
+
+    .content {
+        grid-template-columns: 1fr;
+    }
+
+    .contact {
+        flex-direction: column;
+    }
+
+}
+
+/* PDF / Print */
+
+@media print {
+
+    @page {
+        size: A4;
+        margin: 0;
+    }
+
+    body {
+        padding: 0;
+        background: white;
+    }
+
+    .resume {
+        box-shadow: none;
+        width: 100%;
+    }
+
+    .download {
+        display: none;
+    }
+
+    header, aside {
+        print-color-adjust: exact;
+        -webkit-print-color-adjust: exact;
+    }
+
+}
